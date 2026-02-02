@@ -1,0 +1,61 @@
+=====================================================
+         CAT AUDIO FILES NEEDED
+=====================================================
+
+Place audio files (.wav, .mp3, .ogg) in this folder.
+
+REQUIRED SOUNDS:
+================
+
+1. Purring (2-3 variations)
+   - Looping purr sounds
+   - Different intensities (soft, content, loud)
+   - Search: "cat purring sound effect"
+
+2. Meowing (3-5 variations)  
+   - Short meows
+   - Long meows
+   - Chirps/trills
+   - Search: "cat meow sound effect"
+
+3. Hissing (1-2 variations)
+   - Defensive hiss
+   - Growl/hiss combo
+   - Search: "cat hiss sound effect"
+
+OPTIONAL SOUNDS:
+================
+
+4. Eating/drinking
+5. Soft thuds (landing from jumps)
+6. Scratching
+7. Yawning
+
+FREE SOURCES:
+=============
+
+1. Freesound.org
+   https://freesound.org/search/?q=cat
+   - Free with attribution
+
+2. Pixabay
+   https://pixabay.com/sound-effects/search/cat/
+   - Free for commercial use
+
+3. ZapSplat
+   https://www.zapsplat.com/sound-effect-category/cat/
+   - Free with account
+
+AFTER ADDING:
+=============
+
+1. Import audio files into Unity
+2. Select your Virtual Cat in the scene
+3. Find PlayerInteraction component
+4. Drag audio clips into:
+   - purrSounds array
+   - meowSounds array
+   - hissSounds array
+   - chirpSounds array
+
+=====================================================

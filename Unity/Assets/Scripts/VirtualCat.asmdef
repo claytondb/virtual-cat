@@ -1,0 +1,19 @@
+{
+    "name": "VirtualCat",
+    "rootNamespace": "VirtualCat",
+    "references": [
+        "Unity.AI.Navigation",
+        "Unity.XR.Oculus",
+        "Oculus.VR",
+        "Unity.Animation.Rigging"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

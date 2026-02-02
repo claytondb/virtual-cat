@@ -1,0 +1,83 @@
+=====================================================
+         HOW TO GET A CAT MODEL
+=====================================================
+
+You need a rigged, animated cat 3D model.
+Place the imported model files in this folder.
+
+=====================================================
+OPTION 1: Unity Asset Store (Recommended)
+=====================================================
+
+Best quality, ready-to-use in Unity:
+
+1. "Fully Animated Cats" (~$25)
+   https://assetstore.unity.com/packages/3d/characters/animals/mammals/fully-animated-cats-185493
+   - Multiple cat breeds
+   - 40+ animations
+   - High quality
+
+2. "Cu Cat" (~$5)
+   https://assetstore.unity.com/packages/3d/characters/animals/mammals/cu-cat-10767
+   - 39 animations
+   - Multiple skins
+   - Great reviews
+
+3. "Cat - Simple" (~$5)
+   https://assetstore.unity.com/packages/3d/characters/animals/mammals/cat-simple-82328
+   - Cute style
+   - Basic animations
+
+To import: Window > Asset Store > Purchase > Import
+
+=====================================================
+OPTION 2: Sketchfab (Free options available)
+=====================================================
+
+1. Go to: https://sketchfab.com
+2. Search: "cat rigged animated"
+3. Filter: Downloadable, Free (or Paid)
+4. Download as FBX
+5. Drag FBX into this folder
+
+Recommended free models:
+- "Realistic Animated Walking Cat"
+- "Cat Rigged" by Vr-cvantorium
+- "Lowpoly Cat Rig + Run Animation"
+
+=====================================================
+OPTION 3: TurboSquid / CGTrader
+=====================================================
+
+Professional quality models:
+
+TurboSquid: https://www.turbosquid.com/3d-model/free/rigged/cat
+CGTrader: https://www.cgtrader.com/free-3d-models/cat
+
+Download FBX format, import into Unity.
+
+=====================================================
+AFTER IMPORTING
+=====================================================
+
+1. Select the imported model in Unity
+2. In Inspector, go to "Rig" tab
+3. Set Animation Type: "Humanoid" or "Generic"
+4. Click Apply
+5. Go to "Animation" tab
+6. Check "Import Animation"
+7. Click Apply
+
+Then use Window > Virtual Cat > Setup Wizard
+to configure your cat!
+
+=====================================================
+MINIMUM REQUIREMENTS
+=====================================================
+
+- Rigged skeleton (bones for body, legs, head, tail)
+- At least: Idle, Walk, Run animations
+- FBX or Unity package format
+- Under 50,000 polygons recommended for Quest
+
+=====================================================
